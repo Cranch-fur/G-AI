@@ -1,0 +1,53 @@
+name: Build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build release APK
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleRelease --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: G-AI-android-apk
+          path: app/build/outputs/apk/release/*.apk
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Install WiX 3 (needed by jpackage for .exe/.msi)
+        run: choco install wixtoolset -y --no-progress
+        shell: pwsh
+      - name: Build portable app + installers
+        shell: bash
+        run: |
+          export PATH="$PATH:/c/Program Files (x86)/WiX Toolset v3.14/bin:/c/Program Files (x86)/WiX Toolset v3.11/bin"
+          ./gradlew :desktop:createDistributable --stacktrace
+          ./gradlew :desktop:packageExe :desktop:packageMsi --stacktrace || echo "Installer packaging failed; the portable build is still uploaded."
+      - name: Zip portable build
+        shell: pwsh
+        run: Compress-Archive -Path "desktop/build/compose/binaries/main/app/G AI" -DestinationPath "G-AI-windows-portable.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: G-AI-windows
+          path: |
+            G-AI-windows-portable.zip
+            desktop/build/compose/binaries/main/exe/*.exe
+            desktop/build/compose/binaries/main/msi/*.msi
