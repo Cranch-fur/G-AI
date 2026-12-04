@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">종료</string>
+    <string name="start_with_windows">Windows 시작 시 실행</string>
+    <string name="windows_accent">Windows 강조 색</string>
+    <string name="windows_accent_desc">앱에서 Windows 강조 색 사용</string>
+    <string name="voice_typing_hint">지금 말하세요. Windows 음성 입력이 듣고 있습니다.</string>
+    <string name="voice_typing_info">마이크는 Windows 음성 입력(Win+H)을 사용합니다. 더 나은 결과를 위해 Windows 개인 정보 설정에서 온라인 음성 인식을 켜세요.</string>
+    <string name="hotkey_hint">언제든지 %1$s로 열기</string>
+    <string name="hotkey_start">%s로 열었을 때</string>
+    <string name="hotkey_start_type">질문 입력</string>
+    <string name="hotkey_start_voice">바로 음성 입력 시작</string>
+</resources>

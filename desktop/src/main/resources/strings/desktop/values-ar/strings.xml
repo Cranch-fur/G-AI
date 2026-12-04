@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">خروج</string>
+    <string name="start_with_windows">التشغيل مع Windows</string>
+    <string name="windows_accent">لون التمييز في Windows</string>
+    <string name="windows_accent_desc">استخدام لون التمييز في Windows داخل التطبيق</string>
+    <string name="voice_typing_hint">تحدث الآن. الكتابة الصوتية في Windows تستمع إليك.</string>
+    <string name="voice_typing_info">يستخدم الميكروفون الكتابة الصوتية في Windows (Win+H). للحصول على أفضل النتائج، فعّل التعرّف على الكلام عبر الإنترنت في إعدادات الخصوصية في Windows.</string>
+    <string name="hotkey_hint">افتحه في أي وقت باستخدام %1$s</string>
+    <string name="hotkey_start">عند الفتح باستخدام %s</string>
+    <string name="hotkey_start_type">اكتب سؤالًا</string>
+    <string name="hotkey_start_voice">ابدأ الكتابة بالصوت فورًا</string>
+</resources>

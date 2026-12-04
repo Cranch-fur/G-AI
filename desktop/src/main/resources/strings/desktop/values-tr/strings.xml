@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Çıkış</string>
+    <string name="start_with_windows">Windows ile başlat</string>
+    <string name="windows_accent">Windows vurgu rengi</string>
+    <string name="windows_accent_desc">Uygulamada Windows vurgu rengini kullan</string>
+    <string name="voice_typing_hint">Şimdi konuşun. Windows sesle yazma dinliyor.</string>
+    <string name="voice_typing_info">Mikrofon, Windows sesle yazmayı (Win+H) kullanır. En iyi sonuç için Windows gizlilik ayarlarında Çevrimiçi konuşma tanımayı açın.</string>
+    <string name="hotkey_hint">İstediğiniz zaman %1$s ile açın</string>
+    <string name="hotkey_start">%s ile açıldığında</string>
+    <string name="hotkey_start_type">Soru yaz</string>
+    <string name="hotkey_start_voice">Sesle yazmayı hemen başlat</string>
+</resources>

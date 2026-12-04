@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Вийти</string>
+    <string name="start_with_windows">Запускати разом із Windows</string>
+    <string name="windows_accent">Колір акценту Windows</string>
+    <string name="windows_accent_desc">Використовувати колір акценту Windows у застосунку</string>
+    <string name="voice_typing_hint">Говоріть. Голосове введення Windows слухає.</string>
+    <string name="voice_typing_info">Мікрофон використовує голосове введення Windows (Win+H). Для кращого результату ввімкніть онлайн-розпізнавання мовлення в налаштуваннях конфіденційності Windows.</string>
+    <string name="hotkey_hint">Відкрити будь-коли: %1$s</string>
+    <string name="hotkey_start">Під час відкриття через %s</string>
+    <string name="hotkey_start_type">Ввести запитання</string>
+    <string name="hotkey_start_voice">Одразу почати голосове введення</string>
+</resources>

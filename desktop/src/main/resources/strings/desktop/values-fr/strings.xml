@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Quitter</string>
+    <string name="start_with_windows">Lancer au démarrage de Windows</string>
+    <string name="windows_accent">Couleur d\'accentuation Windows</string>
+    <string name="windows_accent_desc">Utiliser la couleur d\'accentuation de Windows dans l\'application</string>
+    <string name="voice_typing_hint">Parlez maintenant. La saisie vocale Windows vous écoute.</string>
+    <string name="voice_typing_info">Le micro utilise la saisie vocale de Windows (Win+H). Activez la reconnaissance vocale en ligne dans les paramètres de confidentialité de Windows pour de meilleurs résultats.</string>
+    <string name="hotkey_hint">Ouvrir à tout moment avec %1$s</string>
+    <string name="hotkey_start">À l’ouverture avec %s</string>
+    <string name="hotkey_start_type">Taper une question</string>
+    <string name="hotkey_start_voice">Lancer la saisie vocale tout de suite</string>
+</resources>

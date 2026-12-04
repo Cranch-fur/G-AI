@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Выход</string>
+    <string name="start_with_windows">Запускать вместе с Windows</string>
+    <string name="windows_accent">Цвет акцента Windows</string>
+    <string name="windows_accent_desc">Использовать цвет акцента Windows в приложении</string>
+    <string name="voice_typing_hint">Говорите. Голосовой ввод Windows слушает.</string>
+    <string name="voice_typing_info">Микрофон использует голосовой ввод Windows (Win+H). Для лучшего результата включите «Распознавание голоса в сети» в настройках конфиденциальности Windows.</string>
+    <string name="hotkey_hint">Открыть в любой момент: %1$s</string>
+    <string name="hotkey_start">При открытии через %s</string>
+    <string name="hotkey_start_type">Ввод с клавиатуры</string>
+    <string name="hotkey_start_voice">Сразу включать голосовой ввод</string>
+</resources>

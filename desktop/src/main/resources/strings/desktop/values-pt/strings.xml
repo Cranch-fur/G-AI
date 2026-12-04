@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Sair</string>
+    <string name="start_with_windows">Iniciar com o Windows</string>
+    <string name="windows_accent">Cor de destaque do Windows</string>
+    <string name="windows_accent_desc">Usar a cor de destaque do Windows no app</string>
+    <string name="voice_typing_hint">Fale agora. A digitação por voz do Windows está ouvindo.</string>
+    <string name="voice_typing_info">O microfone usa a digitação por voz do Windows (Win+H). Ative o reconhecimento de fala online nas configurações de privacidade do Windows para melhores resultados.</string>
+    <string name="hotkey_hint">Abra a qualquer momento com %1$s</string>
+    <string name="hotkey_start">Ao abrir com %s</string>
+    <string name="hotkey_start_type">Digitar uma pergunta</string>
+    <string name="hotkey_start_voice">Começar a digitação por voz na hora</string>
+</resources>

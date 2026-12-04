@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Esci</string>
+    <string name="start_with_windows">Avvia con Windows</string>
+    <string name="windows_accent">Colore principale di Windows</string>
+    <string name="windows_accent_desc">Usa il colore principale di Windows nell\'app</string>
+    <string name="voice_typing_hint">Parla ora. La digitazione vocale di Windows è in ascolto.</string>
+    <string name="voice_typing_info">Il microfono usa la digitazione vocale di Windows (Win+H). Attiva il riconoscimento vocale online nelle impostazioni sulla privacy di Windows per risultati migliori.</string>
+    <string name="hotkey_hint">Aprilo in qualsiasi momento con %1$s</string>
+    <string name="hotkey_start">All’apertura con %s</string>
+    <string name="hotkey_start_type">Scrivi una domanda</string>
+    <string name="hotkey_start_voice">Avvia subito la dettatura vocale</string>
+</resources>

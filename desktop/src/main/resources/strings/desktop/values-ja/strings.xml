@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">終了</string>
+    <string name="start_with_windows">Windows の起動時に開始</string>
+    <string name="windows_accent">Windows のアクセントカラー</string>
+    <string name="windows_accent_desc">アプリで Windows のアクセントカラーを使用します</string>
+    <string name="voice_typing_hint">話してください。Windows の音声入力が聞き取っています。</string>
+    <string name="voice_typing_info">マイクには Windows の音声入力 (Win+H) を使います。Windows のプライバシー設定で「オンライン音声認識」をオンにすると精度が上がります。</string>
+    <string name="hotkey_hint">%1$s でいつでも開けます</string>
+    <string name="hotkey_start">%s で開いたとき</string>
+    <string name="hotkey_start_type">質問を入力</string>
+    <string name="hotkey_start_voice">すぐに音声入力を開始</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">बाहर निकलें</string>
+    <string name="start_with_windows">Windows के साथ शुरू करें</string>
+    <string name="windows_accent">Windows एक्सेंट कलर</string>
+    <string name="windows_accent_desc">ऐप में Windows का एक्सेंट कलर इस्तेमाल करें</string>
+    <string name="voice_typing_hint">अब बोलें। Windows वॉइस टाइपिंग सुन रहा है।</string>
+    <string name="voice_typing_info">माइक Windows वॉइस टाइपिंग (Win+H) इस्तेमाल करता है। बेहतर नतीजों के लिए Windows की प्राइवेसी सेटिंग में ऑनलाइन स्पीच रिकग्निशन चालू करें।</string>
+    <string name="hotkey_hint">कभी भी %1$s से खोलें</string>
+    <string name="hotkey_start">%s से खोलने पर</string>
+    <string name="hotkey_start_type">सवाल टाइप करें</string>
+    <string name="hotkey_start_voice">तुरंत वॉइस टाइपिंग शुरू करें</string>
+</resources>

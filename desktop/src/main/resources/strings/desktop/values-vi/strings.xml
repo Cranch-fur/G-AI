@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Thoát</string>
+    <string name="start_with_windows">Khởi động cùng Windows</string>
+    <string name="windows_accent">Màu nhấn của Windows</string>
+    <string name="windows_accent_desc">Dùng màu nhấn của Windows trong ứng dụng</string>
+    <string name="voice_typing_hint">Hãy nói. Tính năng nhập bằng giọng nói của Windows đang nghe.</string>
+    <string name="voice_typing_info">Micrô dùng tính năng nhập bằng giọng nói của Windows (Win+H). Hãy bật Nhận dạng giọng nói trực tuyến trong cài đặt quyền riêng tư của Windows để có kết quả tốt nhất.</string>
+    <string name="hotkey_hint">Mở bất cứ lúc nào bằng %1$s</string>
+    <string name="hotkey_start">Khi mở bằng %s</string>
+    <string name="hotkey_start_type">Nhập câu hỏi</string>
+    <string name="hotkey_start_voice">Bắt đầu nhập bằng giọng nói ngay</string>
+</resources>

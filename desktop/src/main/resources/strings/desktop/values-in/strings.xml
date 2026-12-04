@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Keluar</string>
+    <string name="start_with_windows">Mulai bersama Windows</string>
+    <string name="windows_accent">Warna aksen Windows</string>
+    <string name="windows_accent_desc">Gunakan warna aksen Windows di aplikasi</string>
+    <string name="voice_typing_hint">Silakan bicara. Pengetikan suara Windows sedang mendengarkan.</string>
+    <string name="voice_typing_info">Mikrofon menggunakan pengetikan suara Windows (Win+H). Aktifkan Pengenalan ucapan online di setelan privasi Windows untuk hasil terbaik.</string>
+    <string name="hotkey_hint">Buka kapan saja dengan %1$s</string>
+    <string name="hotkey_start">Saat dibuka dengan %s</string>
+    <string name="hotkey_start_type">Ketik pertanyaan</string>
+    <string name="hotkey_start_voice">Langsung mulai mengetik dengan suara</string>
+</resources>

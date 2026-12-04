@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Quit</string>
+    <string name="start_with_windows">Start with Windows</string>
+    <string name="windows_accent">Windows accent color</string>
+    <string name="windows_accent_desc">Use your Windows accent color in the app</string>
+    <string name="voice_typing_hint">Speak now. Windows voice typing is listening.</string>
+    <string name="voice_typing_info">The mic uses Windows voice typing (Win+H). Turn on Online speech recognition in Windows privacy settings for best results.</string>
+    <string name="hotkey_hint">Open anytime with %1$s</string>
+    <string name="hotkey_start">When opened with %s</string>
+    <string name="hotkey_start_type">Type a question</string>
+    <string name="hotkey_start_voice">Start voice typing right away</string>
+</resources>

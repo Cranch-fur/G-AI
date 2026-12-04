@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">Beenden</string>
+    <string name="start_with_windows">Mit Windows starten</string>
+    <string name="windows_accent">Windows-Akzentfarbe</string>
+    <string name="windows_accent_desc">Die Akzentfarbe von Windows in der App verwenden</string>
+    <string name="voice_typing_hint">Jetzt sprechen. Die Windows-Spracheingabe hört zu.</string>
+    <string name="voice_typing_info">Das Mikrofon nutzt die Windows-Spracheingabe (Win+H). Aktiviere für beste Ergebnisse die Online-Spracherkennung in den Datenschutzeinstellungen von Windows.</string>
+    <string name="hotkey_hint">Jederzeit mit %1$s öffnen</string>
+    <string name="hotkey_start">Beim Öffnen mit %s</string>
+    <string name="hotkey_start_type">Frage eintippen</string>
+    <string name="hotkey_start_voice">Spracheingabe sofort starten</string>
+</resources>

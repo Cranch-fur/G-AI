@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tray_quit">退出</string>
+    <string name="start_with_windows">开机时启动</string>
+    <string name="windows_accent">Windows 主题色</string>
+    <string name="windows_accent_desc">在应用中使用 Windows 主题色</string>
+    <string name="voice_typing_hint">请说话，Windows 语音输入正在聆听。</string>
+    <string name="voice_typing_info">麦克风使用 Windows 语音输入 (Win+H)。在 Windows 隐私设置中开启“联机语音识别”效果最佳。</string>
+    <string name="hotkey_hint">随时按 %1$s 打开</string>
+    <string name="hotkey_start">使用 %s 打开时</string>
+    <string name="hotkey_start_type">输入问题</string>
+    <string name="hotkey_start_voice">立即开始语音输入</string>
+</resources>

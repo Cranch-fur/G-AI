@@ -1,0 +1,28 @@
+#include <winuser.h>
+1 ICON "../../desktop/icons/gai.ico"
+1 RT_MANIFEST "gai.manifest"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Cranch"
+      VALUE "FileDescription", "G AI"
+      VALUE "FileVersion", "1.1.0"
+      VALUE "InternalName", "G AI"
+      VALUE "OriginalFilename", "G AI.exe"
+      VALUE "ProductName", "G AI"
+      VALUE "ProductVersion", "1.1.0"
+      VALUE "LegalCopyright", "\xa9 2026 Cranch"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
