@@ -1,4 +1,4 @@
-![G AI](docs/banner.png)
+![G AI](banner.png)
 
 <p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
 
