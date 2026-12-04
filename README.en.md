@@ -11,6 +11,8 @@ Ethiopia, for example. But
 **AI Mode in Google Search**, built on the same Gemini technology, works in over 200 countries.
 G AI makes it as handy as a full assistant: press a button, ask, get your answer.
 
+https://github.com/user-attachments/assets/62e0fc0a-e86a-49a0-922b-3e691afc6c5b
+
 ---
 
 ## Why it's fair play
