@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings looked up by name (shared actions UI); keep them through resource shrinking. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@string/action_*,@string/actions*,@string/unit_*,@string/remove,@string/cancel" />
